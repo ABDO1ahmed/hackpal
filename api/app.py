@@ -496,6 +496,7 @@ HTML_TEMPLATE = r"""
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
+  <link rel="icon" href="https://hacktube-v1.t3.tigrisfiles.io/icon.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=tid_byXpgUyiaQPNO_otpVGnwCaRiDBGSbGXiuBmEsmjGMqCOMoCEQ%2F20261212%2Fauto%2Fs3%2Faws4_request&amp;X-Amz-Date=20261212T202209Z&amp;X-Amz-Expires=7776000&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=e8e749a804cceb403d832aa1716a228517da9f55d2dbae2b02a37c0fc4878f4d"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>HackPal — Social & Chat Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
